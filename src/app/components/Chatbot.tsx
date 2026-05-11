@@ -6,7 +6,7 @@ import { useChat } from "@ai-sdk/react";
 
 export default function Chatbot() {
   const [isOpen, setIsOpen] = useState(false);
-  const { messages, input, handleInputChange, handleSubmit, isLoading } = useChat({
+  const { messages, input = "", handleInputChange, handleSubmit, isLoading } = useChat({
     api: "/api/chat",
   });
   
